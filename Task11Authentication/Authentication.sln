@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Authentication", "Authentication.csproj", "{DE274B62-DB7D-47B4-AD0C-CD9F8FCF508A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE274B62-DB7D-47B4-AD0C-CD9F8FCF508A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE274B62-DB7D-47B4-AD0C-CD9F8FCF508A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE274B62-DB7D-47B4-AD0C-CD9F8FCF508A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE274B62-DB7D-47B4-AD0C-CD9F8FCF508A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F39D8F5E-7597-4D46-8DC4-E1D23BE6484D}
+	EndGlobalSection
+EndGlobal

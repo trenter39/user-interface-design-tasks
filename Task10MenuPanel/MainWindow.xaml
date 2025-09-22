@@ -1,0 +1,32 @@
+﻿<!-- Animate the opacity of text so that it slightly "glows" when hovered over -->
+<Window x:Class="MenuPanel.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" Title="Menu Panel" Width="400" Height="400"
+        WindowStartupLocation="CenterScreen" Background="White">
+    <Grid>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <Label x:Name="LabelMenu" Content="Menu"
+               FontSize="36" FontFamily="Cambria" HorizontalAlignment="Center"
+               Foreground="#333333"/>
+            <Label x:Name="LabelAccount" Content="Account"
+               FontSize="36" FontFamily="Cambria" HorizontalAlignment="Center"
+               Foreground="#333333" Opacity="0.25"
+               MouseEnter="Label_MouseEnter" MouseLeave="Label_MouseLeave"/>
+            <Label x:Name="LabelSettings" Content="Settings"
+               FontSize="36" FontFamily="Cambria" HorizontalAlignment="Center"
+               Foreground="#333333" Opacity="0.25"
+               MouseEnter="Label_MouseEnter" MouseLeave="Label_MouseLeave"/>
+            <Label x:Name="LabelPrivacy" Content="Privacy"
+               FontSize="36" FontFamily="Cambria" HorizontalAlignment="Center"
+               Foreground="#333333" Opacity="0.25"
+               MouseEnter="Label_MouseEnter" MouseLeave="Label_MouseLeave"/>
+            <Label x:Name="LabelLogout" Content="Logout"
+               FontSize="36" FontFamily="Cambria" HorizontalAlignment="Center"
+               Foreground="#333333" Opacity="0.25"
+               MouseEnter="Label_MouseEnter" MouseLeave="Label_MouseLeave"/>
+        </StackPanel>
+    </Grid>
+</Window>
