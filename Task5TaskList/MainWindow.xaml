@@ -5,7 +5,8 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     mc:Ignorable="d" Title="Task List" Height="600" Width="900"
-    Background="#1E1E1E" WindowStartupLocation="CenterScreen">
+    Background="#1E1E1E" Icon="icon.png"
+    WindowStartupLocation="CenterScreen">
     <Window.Resources>
         <SolidColorBrush x:Key="SelectedTaskColor" Color="#4FC3F7"/>
         <Style TargetType="ListBoxItem">

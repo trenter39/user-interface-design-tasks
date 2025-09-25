@@ -1,14 +1,13 @@
-﻿<!--Main background: Blue with a desert and palm trees.
+﻿<!-- Main background: Blue with a desert and palm trees.
     When you click the left mouse button, the palm trees disappear,
-    when you click again, they reappear.-->
+    when you click again, they reappear. -->
 <Window x:Class="DesertPalm.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d"
-        Title="Palm desert" Height="450" Width="800"
-        WindowStartupLocation="CenterScreen">
+        mc:Ignorable="d" Icon="/icon.png" Title="Palm desert"
+        Height="450" Width="800" WindowStartupLocation="CenterScreen">
     <Grid x:Name="MainGrid" MouseDown="MainGrid_MouseDown" Background="#FF62A4E2">
         <TextBlock
             Text="Wasteland"

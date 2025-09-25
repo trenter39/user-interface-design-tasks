@@ -1,11 +1,12 @@
-﻿<!--The button text is black, bold (FontWeight), border: yellow (BorderBrush) with a thickness of 1.
-A textured button. With the inscription: "Files", the background is textured, a light rotation animation is displayed when hovering.-->
+﻿<!-- The button text is black, bold (FontWeight), border: yellow (BorderBrush) with a thickness of 1.
+    A textured button. With the inscription: "Files", the background is textured,
+    a light rotation animation is displayed when hovering. -->
 <Window x:Class="ButtonRotate.MainWindow"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-    mc:Ignorable="d"
+    mc:Ignorable="d" Icon="/icon.png"
     Title="Button Rotate" Width="1280" Height="720"
     WindowStartupLocation="CenterScreen">
     <Window.Resources>

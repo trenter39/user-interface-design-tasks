@@ -6,7 +6,7 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" Title="Image Converter" Height="600" Width="700"
-        Background="#F3F4F6" WindowStartupLocation="CenterScreen">
+        Background="#F3F4F6" WindowStartupLocation="CenterScreen" Icon="/icon.png">
     <Window.Resources>
         <Style TargetType="Button">
             <Setter Property="Foreground" Value="White"/>

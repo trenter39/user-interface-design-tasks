@@ -10,10 +10,12 @@
 
   <ItemGroup>
     <None Remove="background.png" />
+    <None Remove="icon.png" />
   </ItemGroup>
 
   <ItemGroup>
     <Resource Include="background.png" />
+    <Resource Include="icon.png" />
   </ItemGroup>
 
 </Project>

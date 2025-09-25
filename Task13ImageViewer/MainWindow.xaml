@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" Title="Image Viewer" Height="500" Width="800"
         Background="#1E1E1E" WindowStartupLocation="CenterScreen"
-        KeyDown="Window_KeyDown" Loaded="Window_Loaded">
+        KeyDown="Window_KeyDown" Loaded="Window_Loaded" Icon="/icon.png">
     <Window.Resources>
         <Storyboard x:Key="ShowInfoStoryboard">
             <DoubleAnimation Storyboard.TargetName="infoPanel"
