@@ -4,7 +4,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        mc:Ignorable="d" Title="Card Deck" Width="1280" Height="720"
+        mc:Ignorable="d" Title="Card Deck" Width="1200" Height="680" MinWidth="320"
         WindowStartupLocation="CenterScreen" Icon="/icon.png">
     <Window.Resources>
         <DataTemplate x:Key="CardTemplate">
@@ -26,11 +26,16 @@
         </DataTemplate>
     </Window.Resources>
     <Grid>
-        <StackPanel>
-            <TextBlock Text="Card deck of 52 cards"
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Card deck of 52 cards"
                    FontSize="24" FontWeight="Bold" Foreground="DarkBlue"
                    Margin="0, 10, 0, 0" HorizontalAlignment="Center"/>
-            <ScrollViewer>
+        <ScrollViewer Grid.Row="1"
+                      VerticalScrollBarVisibility="Auto"
+                      HorizontalScrollBarVisibility="Disabled">
             <ItemsControl ItemsSource="{Binding Cards}"
                           ItemTemplate="{StaticResource CardTemplate}"
                           HorizontalAlignment="Center" Margin="0, 20, 0, 0">
@@ -41,6 +46,5 @@
                 </ItemsControl.ItemsPanel>
             </ItemsControl>
         </ScrollViewer>
-        </StackPanel>
     </Grid>
 </Window>

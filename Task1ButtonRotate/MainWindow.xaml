@@ -18,6 +18,7 @@
     </Window.Resources>
     <Grid>
         <Button x:Name="InteractiveButton"
+                MouseEnter="InteractiveButton_MouseEnter"
                 Content="Files"
                 Width="300"
                 Height="150"
@@ -32,11 +33,6 @@
             <Button.RenderTransform>
                 <RotateTransform Angle="0"/>
             </Button.RenderTransform>
-            <Button.Triggers>
-                <EventTrigger RoutedEvent="MouseEnter">
-                    <BeginStoryboard Storyboard="{StaticResource rotateAnimation}"/>
-                </EventTrigger>
-            </Button.Triggers>
             <Button.Background>
                 <ImageBrush ImageSource="/texture.jpg"/>
             </Button.Background>

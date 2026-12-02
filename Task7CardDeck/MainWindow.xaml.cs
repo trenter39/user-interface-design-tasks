@@ -26,8 +26,8 @@ namespace CardDeck
     }
     public class PlayingCard
     {
-       public string Value { get; set; }
-       public string Suit { get; set; }
+       public required string Value { get; set; }
+       public required string Suit { get; set; }
        public string SuitSymbol => Suit switch
        {
            "Hearts" => "♥",

@@ -7,7 +7,7 @@
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" Icon="/icon.png" Title="Palm desert"
-        Height="450" Width="800" WindowStartupLocation="CenterScreen">
+        Height="450" Width="800" ResizeMode="CanMinimize" WindowStartupLocation="CenterScreen">
     <Grid x:Name="MainGrid" MouseDown="MainGrid_MouseDown" Background="#FF62A4E2">
         <TextBlock
             Text="Wasteland"

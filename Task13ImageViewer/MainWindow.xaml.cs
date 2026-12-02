@@ -9,7 +9,7 @@ namespace ImageViewer
 {
     public partial class MainWindow : Window
     {
-        private string[] imageFiles;
+        private string[] imageFiles = Array.Empty<string>();
         private int currentIndex = -1;
         private const double ZoomFactorStep = 1.2;
         private System.Windows.Point lastMousePosition;
@@ -24,7 +24,7 @@ namespace ImageViewer
         }
         private void Window_KeyDown(object sender, System.Windows.Input.KeyEventArgs e)
         {
-            if (imageFiles == null || imageFiles.Length == 0) return;
+            if (imageFiles.Length == 0) return;
 
             if(e.Key == Key.Right)
             {
@@ -101,13 +101,13 @@ namespace ImageViewer
         }
         private void Next_Click(object sender, RoutedEventArgs e)
         {
-            if (imageFiles == null || imageFiles.Length == 0) return;
+            if (imageFiles.Length == 0) return;
             currentIndex = Math.Min(currentIndex + 1, imageFiles.Length - 1);
             ShowImage(imageFiles[currentIndex]);
         }
         private void Previous_Click(object sender, RoutedEventArgs e)
         {
-            if (imageFiles == null || imageFiles.Length == 0) return;
+            if (imageFiles.Length == 0) return;
             currentIndex = Math.Max(currentIndex - 1, 0);
             ShowImage(imageFiles[currentIndex]);
         }

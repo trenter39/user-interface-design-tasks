@@ -7,7 +7,7 @@ namespace ImageConverter
 {
     public partial class MainWindow : Window
     {
-        private BitmapImage loadedImage;
+        private BitmapImage? loadedImage;
         public MainWindow()
         {
             InitializeComponent();
@@ -15,7 +15,8 @@ namespace ImageConverter
 
         private void SaveAs_Click(object sender, RoutedEventArgs e)
         {
-            if (loadedImage == null)
+            BitmapImage? image = loadedImage;
+            if (image == null)
             {
                 MessageBox.Show("Open image first!", "Error!", MessageBoxButton.OK, MessageBoxImage.Warning);
                 return;
@@ -27,7 +28,7 @@ namespace ImageConverter
 
             if (dialog.ShowDialog() == true)
             {
-                SaveImage(dialog.FileName);
+                SaveImage(dialog.FileName, image);
                 MessageBox.Show("Image is saved!", "Success!", MessageBoxButton.OK, MessageBoxImage.Information);
             }
         }
@@ -50,7 +51,8 @@ namespace ImageConverter
 
         private void QuickSave(string extension, BitmapEncoder encoder)
         {
-            if(loadedImage == null)
+            BitmapImage? image = loadedImage;
+            if (image == null)
             {
                 MessageBox.Show("Open image first!", "Error!", MessageBoxButton.OK, MessageBoxImage.Warning);
                 return;
@@ -62,17 +64,17 @@ namespace ImageConverter
 
             if (dialog.ShowDialog() == true)
             {
-                SaveImage(dialog.FileName, encoder);
+                SaveImage(dialog.FileName, image, encoder);
                 MessageBox.Show("You converted image successfully!", "Success!", MessageBoxButton.OK, MessageBoxImage.Information);
             }
         }
 
-        private void SaveImage(string filePath, BitmapEncoder encoder = null)
+        private void SaveImage(string filePath, BitmapImage image, BitmapEncoder? encoder = null)
         {
             string ext = System.IO.Path.GetExtension(filePath);
             encoder ??= GetEncoderByExtension(ext);
 
-            encoder.Frames.Add(BitmapFrame.Create(loadedImage));
+            encoder.Frames.Add(BitmapFrame.Create(image));
 
             using(FileStream fs = new FileStream(filePath, FileMode.Create))
             {

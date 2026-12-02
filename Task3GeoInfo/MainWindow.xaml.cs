@@ -32,8 +32,8 @@ namespace GeoInfo
         }
         public class Item
         {
-            public string Content { get; set; }
-            public string Tip { get; set; }
+            public required string Content { get; set; }
+            public required string Tip { get; set; }
         }
     }
 }
